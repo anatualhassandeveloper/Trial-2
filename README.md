@@ -1,14 +1,14 @@
 # ANATU HOME ESTATE
 
-A premium, modern real estate platform built with Next.js 15+, TypeScript, Tailwind CSS, Supabase, and Framer Motion.
+A premium, modern real estate platform built with Next.js 15+, TypeScript, Tailwind CSS, and Framer Motion.
 
 ## Features
 
 - **Premium UI** — Editorial luxury design with charcoal, gold, and navy palette
 - **Property Listings** — Grid/list views, advanced filters, map integration, pagination
 - **Property Details** — Image gallery, mortgage calculator, schedule viewing, similar properties
-- **User Auth** — Email/password authentication via Supabase (demo mode without credentials)
-- **Saved Properties** — Local storage fallback or Supabase sync when authenticated
+- **User Auth** — Demo login/signup flow
+- **Saved Properties** — Local storage persistence
 - **Inquiry System** — Contact forms with Resend email notifications
 - **Dashboard** — User profile, saved properties, inquiry tracking
 - **Admin Panel** — Property, lead, user, blog, and settings management
@@ -23,7 +23,7 @@ A premium, modern real estate platform built with Next.js 15+, TypeScript, Tailw
 | Language | TypeScript |
 | Styling | Tailwind CSS v4, shadcn/ui patterns |
 | Animation | Framer Motion |
-| Backend | Supabase (Auth, Postgres, Storage, RLS) |
+| Backend | Mock data + Resend email |
 | Forms | React Hook Form + Zod |
 | Email | Resend |
 | Maps | Google Maps API |
@@ -59,26 +59,19 @@ RESEND_API_KEY=
 APP_BASE_URL=http://localhost:3000
 ```
 
-The app runs in **demo mode** without Supabase credentials, using built-in mock data.
-
-### Supabase Setup
-
-1. Create a project at [supabase.com](https://supabase.com)
-2. Run the migration in `supabase/migrations/001_initial_schema.sql`
-3. Add your URL and keys to `.env.local`
-4. Set a user's role to `admin` in the `profiles` table for admin access
+The app uses built-in mock data for properties, agents, and blog content.
 
 ## Project Structure
 
 ```
 app/                  # Next.js App Router pages
 components/           # UI, layout, home, property components
-lib/                  # Utilities, Supabase clients, constants
+lib/                  # Utilities and constants
 hooks/                # Custom React hooks
 services/             # Data fetching and email services
 types/                # TypeScript interfaces
 data/                 # Mock data for demo mode
-supabase/             # Database migrations and RLS policies
+data/                 # Mock data
 ```
 
 ## Routes

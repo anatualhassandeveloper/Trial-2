@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { createClient } from "@/lib/supabase/server";
 import { sendInquiryEmail } from "@/services/email";
 import { mockProperties } from "@/data/mock-data";
 
@@ -19,35 +18,6 @@ export async function POST(request: Request) {
     const body = await request.json();
     const data = schema.parse(body);
 
-    const supabase = await createClient();
-    let inquiryId = crypto.randomUUID();
-
-    if (supabase) {
-      const {
-        data: { user },
-      } = await supabase.auth.getUser();
-
-      const { data: inquiry, error } = await supabase
-        .from("inquiries")
-        .insert({
-          property_id: data.property_id || null,
-          user_id: user?.id || null,
-          full_name: data.full_name,
-          email: data.email,
-          phone: data.phone || null,
-          message: data.message,
-          status: "new",
-        })
-        .select()
-        .single();
-
-      if (error) {
-        console.error("[Inquiry] DB error:", error);
-      } else if (inquiry) {
-        inquiryId = inquiry.id;
-      }
-    }
-
     const property = data.property_id
       ? mockProperties.find((p) => p.id === data.property_id)
       : null;
@@ -60,7 +30,7 @@ export async function POST(request: Request) {
       propertyTitle: property?.title,
     });
 
-    return NextResponse.json({ success: true, id: inquiryId });
+    return NextResponse.json({ success: true, id: crypto.randomUUID() });
   } catch (error) {
     if (error instanceof z.ZodError) {
       return NextResponse.json(

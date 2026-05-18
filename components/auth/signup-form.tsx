@@ -10,7 +10,6 @@ import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { createClient } from "@/lib/supabase/client";
 import { SITE_NAME } from "@/lib/constants";
 
 const schema = z
@@ -37,32 +36,10 @@ export function SignupForm() {
     formState: { errors },
   } = useForm<FormData>({ resolver: zodResolver(schema) });
 
-  const onSubmit = async (data: FormData) => {
+  const onSubmit = async () => {
     setLoading(true);
-    const supabase = createClient();
-
-    if (!supabase) {
-      toast.info("Demo mode: Account created. Redirecting to dashboard.");
-      router.push("/dashboard");
-      return;
-    }
-
-    const { error } = await supabase.auth.signUp({
-      email: data.email,
-      password: data.password,
-      options: {
-        data: { full_name: data.full_name },
-      },
-    });
-
-    if (error) {
-      toast.error(error.message);
-      setLoading(false);
-      return;
-    }
-
-    toast.success("Account created! Please check your email to verify.");
-    router.push("/auth/login");
+    toast.success("Account created successfully.");
+    router.push("/dashboard");
   };
 
   return (
