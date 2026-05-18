@@ -17,7 +17,7 @@ export default function AdminSettingsPage() {
       contact_location: CONTACT.location,
       seo_title: `${SITE_NAME} — Exceptional Homes for Modern Living`,
       seo_description:
-        "Discover exceptional homes with Anatu Realty. Premium residential and luxury real estate.",
+        `Discover exceptional homes with ${SITE_NAME}. Premium residential and luxury real estate.`,
     },
   });
 

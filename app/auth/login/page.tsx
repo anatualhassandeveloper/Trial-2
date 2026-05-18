@@ -1,10 +1,11 @@
 import { Suspense } from "react";
 import { LoginForm } from "@/components/auth/login-form";
 import { createMetadata } from "@/lib/metadata";
+import { SITE_NAME } from "@/lib/constants";
 
 export const metadata = createMetadata({
   title: "Sign In",
-  description: "Sign in to your Anatu Realty account.",
+  description: `Sign in to your ${SITE_NAME} account.`,
   path: "/auth/login",
 });
 

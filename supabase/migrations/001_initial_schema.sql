@@ -1,4 +1,4 @@
--- Anatu Realty Database Schema
+-- ANATU HOME ESTATE Database Schema
 -- Run this in Supabase SQL Editor
 
 -- Enable UUID extension
@@ -103,7 +103,7 @@ CREATE TABLE IF NOT EXISTS blog_posts (
 -- Site settings table
 CREATE TABLE IF NOT EXISTS site_settings (
   id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
-  brand_name TEXT NOT NULL DEFAULT 'Anatu Realty',
+  brand_name TEXT NOT NULL DEFAULT 'ANATU HOME ESTATE',
   logo TEXT,
   socials JSONB DEFAULT '{}',
   seo JSONB DEFAULT '{}'

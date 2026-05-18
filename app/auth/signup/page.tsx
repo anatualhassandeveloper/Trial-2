@@ -1,9 +1,10 @@
 import { SignupForm } from "@/components/auth/signup-form";
 import { createMetadata } from "@/lib/metadata";
+import { SITE_NAME } from "@/lib/constants";
 
 export const metadata = createMetadata({
   title: "Create Account",
-  description: "Create your Anatu Realty account.",
+  description: `Create your ${SITE_NAME} account.`,
   path: "/auth/signup",
 });
 

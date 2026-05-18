@@ -24,7 +24,7 @@ export default function AboutPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-neutral-300">
               Founded on the principles of transparency, professionalism, and
-              client-first service, Anatu Realty helps buyers, sellers, and
+              client-first service, {SITE_NAME} helps buyers, sellers, and
               investors navigate the real estate market with confidence.
             </p>
           </FadeIn>
@@ -83,7 +83,7 @@ export default function AboutPage() {
               Leadership
             </h2>
             <p className="mt-4 text-charcoal-600">
-              Led by {CONTACT.name}, Anatu Realty is committed to building
+              Led by {CONTACT.name}, {SITE_NAME} is committed to building
               lasting relationships and delivering exceptional results for every
               client.
             </p>

@@ -7,7 +7,7 @@ import {
   Zap,
 } from "lucide-react";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion/fade-in";
-import { WHY_CHOOSE_US } from "@/lib/constants";
+import { WHY_CHOOSE_US, SITE_NAME } from "@/lib/constants";
 
 const iconMap = {
   Award,
@@ -24,7 +24,7 @@ export function WhyChooseUs() {
       <div className="container-wide">
         <FadeIn className="text-center">
           <p className="text-sm font-medium uppercase tracking-[0.2em] text-gold-400">
-            Why Anatu Realty
+            Why {SITE_NAME}
           </p>
           <h2 className="mt-2 font-serif text-4xl font-semibold lg:text-5xl">
             Built on Trust, Driven by Excellence

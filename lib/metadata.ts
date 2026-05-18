@@ -19,7 +19,7 @@ export function createMetadata({
   const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${SITE_TAGLINE}`;
   const desc =
     description ||
-    "Discover exceptional homes with Anatu Realty. Premium residential and luxury real estate with transparency, expertise, and personalized service.";
+    `Discover exceptional homes with ${SITE_NAME}. Premium residential and luxury real estate with transparency, expertise, and personalized service.`;
 
   const url = `${process.env.APP_BASE_URL || "http://localhost:3000"}${path}`;
 

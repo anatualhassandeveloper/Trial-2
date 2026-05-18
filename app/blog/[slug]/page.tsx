@@ -5,6 +5,7 @@ import { ArrowLeft, Clock } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { createMetadata } from "@/lib/metadata";
+import { SITE_NAME } from "@/lib/constants";
 import { getBlogPostBySlug, getAllBlogSlugs } from "@/services/blog";
 
 interface PageProps {
@@ -89,7 +90,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               <p>
                 Whether you are a first-time buyer or a seasoned investor,
                 understanding the current market landscape is essential for
-                making informed decisions. At Anatu Realty, we are committed to
+                making informed decisions. At {SITE_NAME}, we are committed to
                 providing the insights and guidance you need to navigate every
                 step of your real estate journey with confidence.
               </p>

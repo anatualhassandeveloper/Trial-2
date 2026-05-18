@@ -5,12 +5,13 @@ import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion/fade-
 import { Button } from "@/components/ui/button";
 import { CTASection } from "@/components/home/cta-section";
 import { createMetadata } from "@/lib/metadata";
+import { SITE_NAME } from "@/lib/constants";
 import { getAgents } from "@/services/agents";
 
 export const metadata = createMetadata({
   title: "Our Agents",
   description:
-    "Meet the expert agents at Anatu Realty dedicated to your real estate success.",
+    `Meet the expert agents at ${SITE_NAME} dedicated to your real estate success.`,
   path: "/agents",
 });
 

@@ -4,11 +4,12 @@ import { FadeIn } from "@/components/motion/fade-in";
 import { Button } from "@/components/ui/button";
 import { CTASection } from "@/components/home/cta-section";
 import { createMetadata } from "@/lib/metadata";
+import { SITE_NAME } from "@/lib/constants";
 
 export const metadata = createMetadata({
   title: "Sell Your Home",
   description:
-    "Maximize your property value with expert marketing, staging, and negotiation from Anatu Realty.",
+    `Maximize your property value with expert marketing, staging, and negotiation from ${SITE_NAME}.`,
   path: "/sell",
 });
 
@@ -37,7 +38,7 @@ export default function SellPage() {
         <div className="container-wide">
           <FadeIn>
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-gold-400">
-              Sell With Anatu
+              Sell With {SITE_NAME}
             </p>
             <h1 className="mt-2 max-w-3xl font-serif text-5xl font-semibold lg:text-6xl">
               Achieve the Best Price for Your Property

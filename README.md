@@ -1,4 +1,4 @@
-# Anatu Realty
+# ANATU HOME ESTATE
 
 A premium, modern real estate platform built with Next.js 15+, TypeScript, Tailwind CSS, Supabase, and Framer Motion.
 

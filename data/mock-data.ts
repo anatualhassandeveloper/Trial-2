@@ -5,7 +5,7 @@ export const mockAgents: Agent[] = [
     id: "agent-1",
     full_name: "Victoria Ashford",
     bio: "Victoria specializes in luxury residential properties across coastal markets. With over 15 years of experience, she has closed more than $200M in transactions.",
-    email: "victoria@anatrealty.com",
+    email: "victoria@anatuhomeestate.com",
     phone: "+1 (555) 234-8901",
     avatar_url:
       "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
@@ -17,7 +17,7 @@ export const mockAgents: Agent[] = [
     id: "agent-2",
     full_name: "Marcus Williams",
     bio: "Marcus helps first-time buyers and growing families find their perfect home. His patient approach and market knowledge make complex decisions simple.",
-    email: "marcus@anatrealty.com",
+    email: "marcus@anatuhomeestate.com",
     phone: "+1 (555) 345-9012",
     avatar_url:
       "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop",
@@ -29,7 +29,7 @@ export const mockAgents: Agent[] = [
     id: "agent-3",
     full_name: "Priya Sharma",
     bio: "Priya is an investment property specialist with deep expertise in emerging neighborhoods and rental market analysis.",
-    email: "priya@anatrealty.com",
+    email: "priya@anatuhomeestate.com",
     phone: "+1 (555) 456-0123",
     avatar_url:
       "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop",
@@ -41,7 +41,7 @@ export const mockAgents: Agent[] = [
     id: "agent-4",
     full_name: "David Okonkwo",
     bio: "David brings architectural sensibility to every transaction, helping clients discover homes with exceptional design and lasting value.",
-    email: "david@anatrealty.com",
+    email: "david@anatuhomeestate.com",
     phone: "+1 (555) 567-1234",
     avatar_url:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",

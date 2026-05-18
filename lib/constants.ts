@@ -1,4 +1,4 @@
-export const SITE_NAME = "Anatu Realty";
+export const SITE_NAME = "ANATU HOME ESTATE";
 export const SITE_TAGLINE = "Exceptional Homes for Modern Living";
 export const SITE_URL = process.env.APP_BASE_URL || "http://localhost:3000";
 
@@ -93,7 +93,7 @@ export const TESTIMONIALS = [
     role: "First-time Buyer",
     location: "Austin, TX",
     content:
-      "Anatu Realty made our first home purchase feel effortless. Their transparency and patience throughout the process gave us complete confidence.",
+      "ANATU HOME ESTATE made our first home purchase feel effortless. Their transparency and patience throughout the process gave us complete confidence.",
     rating: 5,
   },
   {
@@ -102,7 +102,7 @@ export const TESTIMONIALS = [
     role: "Property Investor",
     location: "Miami, FL",
     content:
-      "I've worked with many brokerages, but Anatu's market insights and off-market access helped me secure three exceptional investment properties.",
+      "I've worked with many brokerages, but ANATU HOME ESTATE's market insights and off-market access helped me secure three exceptional investment properties.",
     rating: 5,
   },
   {

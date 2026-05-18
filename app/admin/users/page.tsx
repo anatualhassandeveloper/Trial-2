@@ -3,7 +3,7 @@ import { Badge } from "@/components/ui/badge";
 const mockUsers = [
   { id: "1", name: "Sarah Mitchell", email: "sarah@email.com", role: "user", joined: "2026-01-15" },
   { id: "2", name: "James Chen", email: "james@email.com", role: "user", joined: "2026-01-20" },
-  { id: "3", name: "Victoria Ashford", email: "victoria@anatrealty.com", role: "agent", joined: "2025-12-01" },
+  { id: "3", name: "Victoria Ashford", email: "victoria@anatuhomeestate.com", role: "agent", joined: "2025-12-01" },
   { id: "4", name: "Anatu Alhassan", email: "Anetualhassan111@gmail.com", role: "admin", joined: "2025-11-01" },
 ];
 

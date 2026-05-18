@@ -75,7 +75,7 @@ export function SignupForm() {
           Create Account
         </h1>
         <p className="mt-2 text-sm text-charcoal-600">
-          Join Anatu Realty to save properties and manage inquiries.
+          Join {SITE_NAME} to save properties and manage inquiries.
         </p>
       </div>
 

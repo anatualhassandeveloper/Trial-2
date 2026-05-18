@@ -7,10 +7,11 @@ import {
 } from "lucide-react";
 import { mockProperties } from "@/data/mock-data";
 import { createMetadata } from "@/lib/metadata";
+import { SITE_NAME } from "@/lib/constants";
 
 export const metadata = createMetadata({
   title: "Admin Dashboard",
-  description: "Anatu Realty admin panel.",
+  description: `${SITE_NAME} admin panel.`,
   path: "/admin",
 });
 

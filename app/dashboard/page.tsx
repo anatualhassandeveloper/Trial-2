@@ -9,10 +9,11 @@ import { PropertyCard } from "@/components/properties/property-card";
 import { Button } from "@/components/ui/button";
 import { mockProperties } from "@/data/mock-data";
 import { createMetadata } from "@/lib/metadata";
+import { SITE_NAME } from "@/lib/constants";
 
 export const metadata = createMetadata({
   title: "Dashboard",
-  description: "Your Anatu Realty dashboard.",
+  description: `Your ${SITE_NAME} dashboard.`,
   path: "/dashboard",
 });
 
