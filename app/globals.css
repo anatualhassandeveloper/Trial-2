@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --background: #faf9f7;
+  --foreground: #1a1a1a;
+  --gold: #c4a962;
+  --gold-light: #d4bc7a;
+  --charcoal: #1a1a1a;
+  --navy: #0f172a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-gold-400: #d4bc7a;
+  --color-gold-500: #c4a962;
+  --color-gold-600: #b8956a;
+  --color-gold-100: #f5f0e3;
+  --color-gold-800: #8a7340;
+  --color-charcoal-50: #f7f7f7;
+  --color-charcoal-100: #e8e8e8;
+  --color-charcoal-200: #d4d4d4;
+  --color-charcoal-600: #525252;
+  --color-charcoal-700: #404040;
+  --color-charcoal-800: #2a2a2a;
+  --color-charcoal-900: #1a1a1a;
+  --color-navy-800: #1e293b;
+  --color-navy-900: #0f172a;
+  --color-neutral-50: #faf9f7;
+  --color-neutral-100: #f5f3ef;
+  --color-neutral-200: #e8e4dc;
+  --color-neutral-300: #d6d0c4;
+  --color-neutral-400: #a8a196;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "DM Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-dark {
+  background: rgba(26, 26, 26, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #c4a962 0%, #d4bc7a 50%, #b8956a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-padding {
+  @apply px-4 sm:px-6 lg:px-8 py-20 lg:py-28;
+}
+
+.container-wide {
+  @apply mx-auto max-w-7xl;
+}
+
+.container-narrow {
+  @apply mx-auto max-w-4xl;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f3ef;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d6d0c4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a196;
+}
+
+:focus-visible {
+  outline: 2px solid #c4a962;
+  outline-offset: 2px;
+}
+
+.img-zoom {
+  overflow: hidden;
+}
+
+.img-zoom img {
+  transition: transform 0.7s cubic-bezier(0.21, 0.47, 0.32, 0.98);
+}
+
+.img-zoom:hover img {
+  transform: scale(1.05);
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(26, 26, 26, 0.3) 0%,
+    rgba(26, 26, 26, 0.5) 50%,
+    rgba(26, 26, 26, 0.85) 100%
+  );
+}
+
+.card-lift {
+  transition: transform 0.4s cubic-bezier(0.21, 0.47, 0.32, 0.98),
+    box-shadow 0.4s cubic-bezier(0.21, 0.47, 0.32, 0.98);
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(26, 26, 26, 0.15);
+}
